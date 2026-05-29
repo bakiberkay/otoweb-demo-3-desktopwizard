@@ -1,0 +1,14 @@
+{
+  "str_brand_name": "DesktopWizard",
+  "str_brand_tagline": "Build smarter. Benchmark instantly.",
+  "str_contact_email": "hello@desktopwizard.example",
+  "str_seo_default_title": "DesktopWizard — PC builder with live gaming benchmarks",
+  "str_seo_default_description": "Pick real CPUs, GPUs, RAM and storage, and see live gaming benchmark results for your build.",
+  "str_home_hero_headline": "Spec your next rig. See the FPS before you buy.",
+  "str_home_hero_subhead": "DesktopWizard pairs a no-nonsense parts picker with live gaming benchmarks, so you know exactly what your build will do at 1080p, 1440p, and 4K.",
+  "str_home_hero_cta_primary": "Open the Builder",
+  "str_cta_heading": "Ready to build your dream rig?",
+  "str_cta_body": "Drop into the Builder and start swapping parts. The benchmarks update as you go.",
+  "str_cta_primary_label": "Launch the Builder",
+  "str_contact_hero_headline": "Get in touch"
+}

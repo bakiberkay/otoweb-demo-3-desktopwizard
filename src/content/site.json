@@ -1,0 +1,927 @@
+{
+  "schemaVersion": 1,
+  "id": "desktopwizard",
+  "meta": {
+    "brand": {
+      "nameStringId": "str_brand_name",
+      "taglineStringId": "str_brand_tagline",
+      "logoAssetId": "ast_logo"
+    },
+    "contact": {
+      "emailStringId": "str_contact_email"
+    },
+    "social": [
+      "soc_youtube",
+      "soc_twitter",
+      "soc_github"
+    ],
+    "seo": {
+      "defaultTitleStringId": "str_seo_default_title",
+      "defaultDescriptionStringId": "str_seo_default_description",
+      "defaultOgImageAssetId": "ast_og_default"
+    }
+  },
+  "i18n": {
+    "canonical": "en",
+    "targets": []
+  },
+  "theme": {
+    "themeName": "soft"
+  },
+  "pages": [
+    {
+      "id": "pg_home",
+      "slug": "",
+      "navLabelStringId": "str_nav_home",
+      "sectionIds": [
+        "sec_home_hero",
+        "sec_home_features",
+        "sec_home_cta"
+      ],
+      "editorMeta": {
+        "label": "Home",
+        "showInNav": true
+      }
+    },
+    {
+      "id": "pg_builder",
+      "slug": "builder",
+      "navLabelStringId": "str_nav_builder",
+      "sectionIds": [
+        "sec_builder_hero",
+        "sec_builder_intro",
+        "sec_builder_features",
+        "sec_home_cta"
+      ],
+      "editorMeta": {
+        "label": "Builder",
+        "showInNav": true
+      }
+    },
+    {
+      "id": "pg_about",
+      "slug": "about",
+      "navLabelStringId": "str_nav_about",
+      "sectionIds": [
+        "sec_about_hero",
+        "sec_about_content"
+      ],
+      "editorMeta": {
+        "label": "About",
+        "showInNav": true
+      }
+    },
+    {
+      "id": "pg_contact",
+      "slug": "contact",
+      "navLabelStringId": "str_nav_contact",
+      "sectionIds": [
+        "sec_contact_hero",
+        "sec_contact_form"
+      ],
+      "editorMeta": {
+        "label": "Contact",
+        "showInNav": true
+      }
+    }
+  ],
+  "sections": {
+    "sec_home_hero": {
+      "id": "sec_home_hero",
+      "editorMeta": {
+        "label": "Home — Hero"
+      },
+      "type": "hero",
+      "variant": "centered",
+      "eyebrowStringId": "str_home_hero_eyebrow",
+      "headlineStringId": "str_home_hero_headline",
+      "subheadStringId": "str_home_hero_subhead",
+      "primaryCtaLabelStringId": "str_home_hero_cta_primary",
+      "primaryCtaHref": "/builder",
+      "secondaryCtaLabelStringId": "str_home_hero_cta_secondary",
+      "secondaryCtaHref": "/about",
+      "backgroundAssetId": "ast_home_hero_bg"
+    },
+    "sec_home_features": {
+      "id": "sec_home_features",
+      "editorMeta": {
+        "label": "Home — Why DesktopWizard"
+      },
+      "type": "features",
+      "variant": "grid-3",
+      "headingStringId": "str_home_features_heading",
+      "introStringId": "str_home_features_intro",
+      "featureIds": [
+        "ftr_live_benchmarks",
+        "ftr_real_parts",
+        "ftr_unbiased_data"
+      ]
+    },
+    "sec_home_cta": {
+      "id": "sec_home_cta",
+      "editorMeta": {
+        "label": "Shared — Builder CTA"
+      },
+      "type": "cta",
+      "variant": "banner",
+      "headingStringId": "str_cta_heading",
+      "bodyStringId": "str_cta_body",
+      "primaryCtaLabelStringId": "str_cta_primary_label",
+      "primaryCtaHref": "/builder",
+      "secondaryCtaLabelStringId": "str_cta_secondary_label",
+      "secondaryCtaHref": "/contact"
+    },
+    "sec_builder_hero": {
+      "id": "sec_builder_hero",
+      "editorMeta": {
+        "label": "Builder — Hero"
+      },
+      "type": "hero",
+      "variant": "centered",
+      "headlineStringId": "str_builder_hero_headline",
+      "subheadStringId": "str_builder_hero_subhead",
+      "backgroundAssetId": "ast_builder_hero_bg"
+    },
+    "sec_builder_intro": {
+      "id": "sec_builder_intro",
+      "editorMeta": {
+        "label": "Builder — How it works"
+      },
+      "type": "text-block",
+      "variant": "two-column",
+      "eyebrowStringId": "str_builder_intro_eyebrow",
+      "headingStringId": "str_builder_intro_heading",
+      "bodyStringId": "str_builder_intro_body",
+      "secondaryBodyStringId": "str_builder_intro_secondary_body"
+    },
+    "sec_builder_features": {
+      "id": "sec_builder_features",
+      "editorMeta": {
+        "label": "Builder — Tool capabilities"
+      },
+      "type": "features",
+      "variant": "grid-4",
+      "headingStringId": "str_builder_features_heading",
+      "introStringId": "str_builder_features_intro",
+      "featureIds": [
+        "ftr_cpu_picker",
+        "ftr_gpu_picker",
+        "ftr_ram_storage",
+        "ftr_live_fps"
+      ]
+    },
+    "sec_about_hero": {
+      "id": "sec_about_hero",
+      "editorMeta": {
+        "label": "About — Hero"
+      },
+      "type": "hero",
+      "variant": "split-left",
+      "eyebrowStringId": "str_about_hero_eyebrow",
+      "headlineStringId": "str_about_hero_headline",
+      "subheadStringId": "str_about_hero_subhead",
+      "backgroundAssetId": "ast_about_hero_bg"
+    },
+    "sec_about_content": {
+      "id": "sec_about_content",
+      "editorMeta": {
+        "label": "About — Story & methodology"
+      },
+      "type": "rich-text",
+      "contentStringId": "str_about_content"
+    },
+    "sec_contact_hero": {
+      "id": "sec_contact_hero",
+      "editorMeta": {
+        "label": "Contact — Hero"
+      },
+      "type": "hero",
+      "variant": "centered",
+      "headlineStringId": "str_contact_hero_headline",
+      "subheadStringId": "str_contact_hero_subhead"
+    },
+    "sec_contact_form": {
+      "id": "sec_contact_form",
+      "editorMeta": {
+        "label": "Contact — Form"
+      },
+      "type": "contact-form",
+      "headingStringId": "str_contact_form_heading",
+      "introStringId": "str_contact_form_intro",
+      "fields": [
+        {
+          "name": "name",
+          "kind": "text",
+          "labelStringId": "str_contact_form_field_name",
+          "required": true
+        },
+        {
+          "name": "email",
+          "kind": "email",
+          "labelStringId": "str_contact_form_field_email",
+          "required": true
+        },
+        {
+          "name": "message",
+          "kind": "textarea",
+          "labelStringId": "str_contact_form_field_message",
+          "required": true
+        }
+      ],
+      "submitLabelStringId": "str_contact_form_submit",
+      "successMessageStringId": "str_contact_form_success",
+      "errorMessageStringId": "str_contact_form_error",
+      "routing": {
+        "kind": "netlify-forms",
+        "destination": ""
+      }
+    }
+  },
+  "entities": {
+    "testimonials": {},
+    "services": {},
+    "features": {
+      "ftr_live_benchmarks": {
+        "id": "ftr_live_benchmarks",
+        "titleStringId": "str_ftr_live_benchmarks_title",
+        "descriptionStringId": "str_ftr_live_benchmarks_desc",
+        "iconAssetId": "ast_icon_gauge"
+      },
+      "ftr_real_parts": {
+        "id": "ftr_real_parts",
+        "titleStringId": "str_ftr_real_parts_title",
+        "descriptionStringId": "str_ftr_real_parts_desc",
+        "iconAssetId": "ast_icon_chip"
+      },
+      "ftr_unbiased_data": {
+        "id": "ftr_unbiased_data",
+        "titleStringId": "str_ftr_unbiased_data_title",
+        "descriptionStringId": "str_ftr_unbiased_data_desc",
+        "iconAssetId": "ast_icon_shield"
+      },
+      "ftr_cpu_picker": {
+        "id": "ftr_cpu_picker",
+        "titleStringId": "str_ftr_cpu_picker_title",
+        "descriptionStringId": "str_ftr_cpu_picker_desc",
+        "iconAssetId": "ast_icon_cpu"
+      },
+      "ftr_gpu_picker": {
+        "id": "ftr_gpu_picker",
+        "titleStringId": "str_ftr_gpu_picker_title",
+        "descriptionStringId": "str_ftr_gpu_picker_desc",
+        "iconAssetId": "ast_icon_gpu"
+      },
+      "ftr_ram_storage": {
+        "id": "ftr_ram_storage",
+        "titleStringId": "str_ftr_ram_storage_title",
+        "descriptionStringId": "str_ftr_ram_storage_desc",
+        "iconAssetId": "ast_icon_ram"
+      },
+      "ftr_live_fps": {
+        "id": "ftr_live_fps",
+        "titleStringId": "str_ftr_live_fps_title",
+        "descriptionStringId": "str_ftr_live_fps_desc",
+        "iconAssetId": "ast_icon_gauge"
+      }
+    },
+    "galleryItems": {},
+    "socialLinks": {
+      "soc_youtube": {
+        "id": "soc_youtube",
+        "platform": "youtube",
+        "handleStringId": "str_soc_youtube_handle",
+        "url": "https://youtube.com/@desktopwizard"
+      },
+      "soc_twitter": {
+        "id": "soc_twitter",
+        "platform": "twitter",
+        "handleStringId": "str_soc_twitter_handle",
+        "url": "https://twitter.com/desktopwizard"
+      },
+      "soc_github": {
+        "id": "soc_github",
+        "platform": "github",
+        "handleStringId": "str_soc_github_handle",
+        "url": "https://github.com/desktopwizard"
+      }
+    }
+  },
+  "strings": {
+    "str_brand_name": {
+      "source": "placeholder",
+      "canonical": "DesktopWizard",
+      "editorMeta": {
+        "label": "Brand name"
+      }
+    },
+    "str_brand_tagline": {
+      "source": "placeholder",
+      "canonical": "Build smarter. Benchmark instantly.",
+      "editorMeta": {
+        "label": "Brand tagline"
+      }
+    },
+    "str_contact_email": {
+      "source": "placeholder",
+      "canonical": "hello@desktopwizard.example",
+      "editorMeta": {
+        "label": "Contact email"
+      }
+    },
+    "str_seo_default_title": {
+      "source": "placeholder",
+      "canonical": "DesktopWizard — PC builder with live gaming benchmarks",
+      "editorMeta": {
+        "label": "Default page title"
+      }
+    },
+    "str_seo_default_description": {
+      "source": "placeholder",
+      "canonical": "Pick real CPUs, GPUs, RAM and storage, and see live gaming benchmark results for your build.",
+      "editorMeta": {
+        "label": "Default meta description",
+        "maxLength": 160
+      }
+    },
+    "str_nav_home": {
+      "source": "placeholder",
+      "canonical": "Home",
+      "editorMeta": {
+        "label": "Nav: Home"
+      }
+    },
+    "str_nav_builder": {
+      "source": "placeholder",
+      "canonical": "Builder",
+      "editorMeta": {
+        "label": "Nav: Builder"
+      }
+    },
+    "str_nav_about": {
+      "source": "placeholder",
+      "canonical": "About",
+      "editorMeta": {
+        "label": "Nav: About"
+      }
+    },
+    "str_nav_contact": {
+      "source": "placeholder",
+      "canonical": "Contact",
+      "editorMeta": {
+        "label": "Nav: Contact"
+      }
+    },
+    "str_home_hero_eyebrow": {
+      "source": "placeholder",
+      "canonical": "PC builds · Live benchmarks · Real data",
+      "editorMeta": {
+        "label": "Home hero — eyebrow"
+      }
+    },
+    "str_home_hero_headline": {
+      "source": "placeholder",
+      "canonical": "Spec your next rig. See the FPS before you buy.",
+      "editorMeta": {
+        "label": "Home hero — headline"
+      }
+    },
+    "str_home_hero_subhead": {
+      "source": "placeholder",
+      "canonical": "DesktopWizard pairs a no-nonsense parts picker with live gaming benchmarks, so you know exactly what your build will do at 1080p, 1440p, and 4K.",
+      "editorMeta": {
+        "label": "Home hero — subhead",
+        "multiline": true
+      }
+    },
+    "str_home_hero_cta_primary": {
+      "source": "placeholder",
+      "canonical": "Open the Builder",
+      "editorMeta": {
+        "label": "Home hero — primary CTA label"
+      }
+    },
+    "str_home_hero_cta_secondary": {
+      "source": "placeholder",
+      "canonical": "How we benchmark",
+      "editorMeta": {
+        "label": "Home hero — secondary CTA label"
+      }
+    },
+    "str_home_features_heading": {
+      "source": "placeholder",
+      "canonical": "Why builders use DesktopWizard",
+      "editorMeta": {
+        "label": "Home features — heading"
+      }
+    },
+    "str_home_features_intro": {
+      "source": "placeholder",
+      "canonical": "Tools and data built for enthusiasts who want answers, not guesswork.",
+      "editorMeta": {
+        "label": "Home features — intro"
+      }
+    },
+    "str_ftr_live_benchmarks_title": {
+      "source": "placeholder",
+      "canonical": "Live gaming benchmarks",
+      "editorMeta": {
+        "label": "Feature: Live benchmarks — title"
+      }
+    },
+    "str_ftr_live_benchmarks_desc": {
+      "source": "placeholder",
+      "canonical": "Pick your parts and watch FPS estimates update in real time across popular AAA and esports titles.",
+      "editorMeta": {
+        "label": "Feature: Live benchmarks — description",
+        "multiline": true
+      }
+    },
+    "str_ftr_real_parts_title": {
+      "source": "placeholder",
+      "canonical": "Real components, real prices",
+      "editorMeta": {
+        "label": "Feature: Real parts — title"
+      }
+    },
+    "str_ftr_real_parts_desc": {
+      "source": "placeholder",
+      "canonical": "Choose from current-gen CPUs, GPUs, motherboards and memory — no vague tiers, no fake SKUs.",
+      "editorMeta": {
+        "label": "Feature: Real parts — description",
+        "multiline": true
+      }
+    },
+    "str_ftr_unbiased_data_title": {
+      "source": "placeholder",
+      "canonical": "Independent and transparent",
+      "editorMeta": {
+        "label": "Feature: Independent data — title"
+      }
+    },
+    "str_ftr_unbiased_data_desc": {
+      "source": "placeholder",
+      "canonical": "Our benchmark methodology is public. No vendor sponsorships dictate the numbers you see.",
+      "editorMeta": {
+        "label": "Feature: Independent data — description",
+        "multiline": true
+      }
+    },
+    "str_cta_heading": {
+      "source": "placeholder",
+      "canonical": "Ready to build your dream rig?",
+      "editorMeta": {
+        "label": "CTA — heading"
+      }
+    },
+    "str_cta_body": {
+      "source": "placeholder",
+      "canonical": "Drop into the Builder and start swapping parts. The benchmarks update as you go.",
+      "editorMeta": {
+        "label": "CTA — body"
+      }
+    },
+    "str_cta_primary_label": {
+      "source": "placeholder",
+      "canonical": "Launch the Builder",
+      "editorMeta": {
+        "label": "CTA — primary button label"
+      }
+    },
+    "str_cta_secondary_label": {
+      "source": "placeholder",
+      "canonical": "Talk to us",
+      "editorMeta": {
+        "label": "CTA — secondary button label"
+      }
+    },
+    "str_builder_hero_headline": {
+      "source": "placeholder",
+      "canonical": "The Builder",
+      "editorMeta": {
+        "label": "Builder hero — headline"
+      }
+    },
+    "str_builder_hero_subhead": {
+      "source": "placeholder",
+      "canonical": "Compose a full PC spec on the left. Watch live gaming benchmarks light up on the right.",
+      "editorMeta": {
+        "label": "Builder hero — subhead",
+        "multiline": true
+      }
+    },
+    "str_builder_intro_eyebrow": {
+      "source": "placeholder",
+      "canonical": "How it works",
+      "editorMeta": {
+        "label": "Builder intro — eyebrow"
+      }
+    },
+    "str_builder_intro_heading": {
+      "source": "placeholder",
+      "canonical": "Real parts in. Real frame rates out.",
+      "editorMeta": {
+        "label": "Builder intro — heading"
+      }
+    },
+    "str_builder_intro_body": {
+      "source": "placeholder",
+      "canonical": "Start by picking a CPU and GPU. As you confirm each component, DesktopWizard models the build against our benchmark database and projects performance across a curated list of games and resolutions.",
+      "editorMeta": {
+        "label": "Builder intro — body",
+        "multiline": true
+      }
+    },
+    "str_builder_intro_secondary_body": {
+      "source": "placeholder",
+      "canonical": "Compatibility checks run in the background — sockets, memory standards, PSU headroom, and case clearance. If something doesn't fit, you'll know before you check out anywhere.",
+      "editorMeta": {
+        "label": "Builder intro — secondary body",
+        "multiline": true
+      }
+    },
+    "str_builder_features_heading": {
+      "source": "placeholder",
+      "canonical": "What's inside the Builder",
+      "editorMeta": {
+        "label": "Builder features — heading"
+      }
+    },
+    "str_builder_features_intro": {
+      "source": "placeholder",
+      "canonical": "Every section is wired into the benchmark engine.",
+      "editorMeta": {
+        "label": "Builder features — intro"
+      }
+    },
+    "str_ftr_cpu_picker_title": {
+      "source": "placeholder",
+      "canonical": "CPU picker",
+      "editorMeta": {
+        "label": "Builder feature: CPU — title"
+      }
+    },
+    "str_ftr_cpu_picker_desc": {
+      "source": "placeholder",
+      "canonical": "Current Intel and AMD desktop chips with core counts, clock targets, and TDP shown up front.",
+      "editorMeta": {
+        "label": "Builder feature: CPU — description",
+        "multiline": true
+      }
+    },
+    "str_ftr_gpu_picker_title": {
+      "source": "placeholder",
+      "canonical": "GPU picker",
+      "editorMeta": {
+        "label": "Builder feature: GPU — title"
+      }
+    },
+    "str_ftr_gpu_picker_desc": {
+      "source": "placeholder",
+      "canonical": "Compare GeForce and Radeon cards across VRAM, power draw, and ray-tracing performance.",
+      "editorMeta": {
+        "label": "Builder feature: GPU — description",
+        "multiline": true
+      }
+    },
+    "str_ftr_ram_storage_title": {
+      "source": "placeholder",
+      "canonical": "Memory & storage",
+      "editorMeta": {
+        "label": "Builder feature: RAM & storage — title"
+      }
+    },
+    "str_ftr_ram_storage_desc": {
+      "source": "placeholder",
+      "canonical": "DDR5 kits, NVMe SSDs, and SATA drives — capacities and speeds factored into load-time estimates.",
+      "editorMeta": {
+        "label": "Builder feature: RAM & storage — description",
+        "multiline": true
+      }
+    },
+    "str_ftr_live_fps_title": {
+      "source": "placeholder",
+      "canonical": "Live FPS readout",
+      "editorMeta": {
+        "label": "Builder feature: Live FPS — title"
+      }
+    },
+    "str_ftr_live_fps_desc": {
+      "source": "placeholder",
+      "canonical": "Projected average and 1% low FPS across a rotating set of popular titles, at 1080p, 1440p, and 4K.",
+      "editorMeta": {
+        "label": "Builder feature: Live FPS — description",
+        "multiline": true
+      }
+    },
+    "str_about_hero_eyebrow": {
+      "source": "placeholder",
+      "canonical": "About",
+      "editorMeta": {
+        "label": "About hero — eyebrow"
+      }
+    },
+    "str_about_hero_headline": {
+      "source": "placeholder",
+      "canonical": "We're builders obsessed with honest numbers.",
+      "editorMeta": {
+        "label": "About hero — headline"
+      }
+    },
+    "str_about_hero_subhead": {
+      "source": "placeholder",
+      "canonical": "DesktopWizard exists to give PC enthusiasts a clearer signal in a market full of marketing claims.",
+      "editorMeta": {
+        "label": "About hero — subhead",
+        "multiline": true
+      }
+    },
+    "str_about_content": {
+      "source": "placeholder",
+      "canonical": "## Our mission\n\nDesktopWizard was built by a small team of PC enthusiasts who got tired of squinting at review charts to figure out whether a build would actually hit their target frame rate. We wanted a single tool that let you spec a rig with real parts and see — instantly — how it would behave in the games you care about.\n\n## How we benchmark\n\nEvery component in the Builder is tied to test data captured on standardized rigs running a fixed set of titles, drivers, and graphics presets. We publish the full methodology and the raw data tables so anyone can audit how we got from \"a GPU\" to \"projected 1% low FPS\".\n\n## Why you can trust the data\n\n- **No paid placements.** Vendors don't pay to appear higher in the picker.\n- **Versioned datasets.** Each benchmark batch is tagged with driver and BIOS versions.\n- **Open methodology.** Read our test harness notes and dispute any number you think is off.\n\n## Who's behind it\n\nDesktopWizard is run by a small crew of hardware reviewers, ex-IT pros, and gamers who care more about getting the call right than getting the hype right.",
+      "editorMeta": {
+        "label": "About — body content (markdown)",
+        "multiline": true
+      }
+    },
+    "str_contact_hero_headline": {
+      "source": "placeholder",
+      "canonical": "Get in touch",
+      "editorMeta": {
+        "label": "Contact hero — headline"
+      }
+    },
+    "str_contact_hero_subhead": {
+      "source": "placeholder",
+      "canonical": "Questions, bug reports, methodology disputes — we want to hear from you.",
+      "editorMeta": {
+        "label": "Contact hero — subhead"
+      }
+    },
+    "str_contact_form_heading": {
+      "source": "placeholder",
+      "canonical": "Send us a message",
+      "editorMeta": {
+        "label": "Contact form — heading"
+      }
+    },
+    "str_contact_form_intro": {
+      "source": "placeholder",
+      "canonical": "We read every message and try to reply within a couple of business days.",
+      "editorMeta": {
+        "label": "Contact form — intro"
+      }
+    },
+    "str_contact_form_submit": {
+      "source": "placeholder",
+      "canonical": "Send message",
+      "editorMeta": {
+        "label": "Contact form — submit label"
+      }
+    },
+    "str_contact_form_success": {
+      "source": "placeholder",
+      "canonical": "Thanks — your message is in the queue. We'll get back to you soon.",
+      "editorMeta": {
+        "label": "Contact form — success message"
+      }
+    },
+    "str_contact_form_error": {
+      "source": "placeholder",
+      "canonical": "Something went wrong sending your message. Please try again or email us directly.",
+      "editorMeta": {
+        "label": "Contact form — error message"
+      }
+    },
+    "str_contact_form_field_name": {
+      "source": "authored",
+      "canonical": "Your Name",
+      "editorMeta": {
+        "label": "Form field — name label"
+      }
+    },
+    "str_contact_form_field_email": {
+      "source": "authored",
+      "canonical": "Email Address",
+      "editorMeta": {
+        "label": "Form field — email label"
+      }
+    },
+    "str_contact_form_field_message": {
+      "source": "authored",
+      "canonical": "Message",
+      "editorMeta": {
+        "label": "Form field — message label"
+      }
+    },
+    "str_soc_youtube_handle": {
+      "source": "placeholder",
+      "canonical": "@desktopwizard",
+      "editorMeta": {
+        "label": "YouTube handle"
+      }
+    },
+    "str_soc_twitter_handle": {
+      "source": "placeholder",
+      "canonical": "@desktopwizard",
+      "editorMeta": {
+        "label": "Twitter handle"
+      }
+    },
+    "str_soc_github_handle": {
+      "source": "placeholder",
+      "canonical": "desktopwizard",
+      "editorMeta": {
+        "label": "GitHub handle"
+      }
+    },
+    "str_alt_logo": {
+      "source": "placeholder",
+      "canonical": "DesktopWizard logo",
+      "editorMeta": {
+        "label": "Alt — logo"
+      }
+    },
+    "str_alt_og_default": {
+      "source": "placeholder",
+      "canonical": "DesktopWizard — PC builder with live gaming benchmarks",
+      "editorMeta": {
+        "label": "Alt — default share image"
+      }
+    },
+    "str_alt_home_hero_bg": {
+      "source": "placeholder",
+      "canonical": "Backlit gaming PC interior with RGB lighting",
+      "editorMeta": {
+        "label": "Alt — home hero background"
+      }
+    },
+    "str_alt_builder_hero_bg": {
+      "source": "placeholder",
+      "canonical": "Close-up of a graphics card and benchmark overlay",
+      "editorMeta": {
+        "label": "Alt — builder hero background"
+      }
+    },
+    "str_alt_about_hero_bg": {
+      "source": "placeholder",
+      "canonical": "A test bench rig running a game benchmark",
+      "editorMeta": {
+        "label": "Alt — about hero background"
+      }
+    },
+    "str_alt_icon_gauge": {
+      "source": "placeholder",
+      "canonical": "Performance gauge icon",
+      "editorMeta": {
+        "label": "Alt — gauge icon"
+      }
+    },
+    "str_alt_icon_chip": {
+      "source": "placeholder",
+      "canonical": "Microchip icon",
+      "editorMeta": {
+        "label": "Alt — chip icon"
+      }
+    },
+    "str_alt_icon_shield": {
+      "source": "placeholder",
+      "canonical": "Shield icon",
+      "editorMeta": {
+        "label": "Alt — shield icon"
+      }
+    },
+    "str_alt_icon_cpu": {
+      "source": "placeholder",
+      "canonical": "CPU icon",
+      "editorMeta": {
+        "label": "Alt — CPU icon"
+      }
+    },
+    "str_alt_icon_gpu": {
+      "source": "placeholder",
+      "canonical": "GPU icon",
+      "editorMeta": {
+        "label": "Alt — GPU icon"
+      }
+    },
+    "str_alt_icon_ram": {
+      "source": "placeholder",
+      "canonical": "RAM stick icon",
+      "editorMeta": {
+        "label": "Alt — RAM icon"
+      }
+    }
+  },
+  "assets": {
+    "ast_logo": {
+      "id": "ast_logo",
+      "kind": "logo",
+      "intent": "brand-logo",
+      "altTextId": "str_alt_logo",
+      "editorMeta": {
+        "label": "Brand logo",
+        "replaceableViaAdmin": true
+      }
+    },
+    "ast_og_default": {
+      "id": "ast_og_default",
+      "kind": "image",
+      "intent": "og-default",
+      "altTextId": "str_alt_og_default",
+      "editorMeta": {
+        "label": "Default share image",
+        "replaceableViaAdmin": true
+      }
+    },
+    "ast_home_hero_bg": {
+      "id": "ast_home_hero_bg",
+      "kind": "image",
+      "intent": "hero-background",
+      "altTextId": "str_alt_home_hero_bg",
+      "editorMeta": {
+        "label": "Home hero background",
+        "replaceableViaAdmin": true
+      }
+    },
+    "ast_builder_hero_bg": {
+      "id": "ast_builder_hero_bg",
+      "kind": "image",
+      "intent": "hero-background",
+      "altTextId": "str_alt_builder_hero_bg",
+      "editorMeta": {
+        "label": "Builder hero background",
+        "replaceableViaAdmin": true
+      }
+    },
+    "ast_about_hero_bg": {
+      "id": "ast_about_hero_bg",
+      "kind": "image",
+      "intent": "hero-background",
+      "altTextId": "str_alt_about_hero_bg",
+      "editorMeta": {
+        "label": "About hero background",
+        "replaceableViaAdmin": true
+      }
+    },
+    "ast_icon_gauge": {
+      "id": "ast_icon_gauge",
+      "kind": "icon",
+      "intent": "feature-icon",
+      "altTextId": "str_alt_icon_gauge",
+      "editorMeta": {
+        "label": "Gauge icon",
+        "replaceableViaAdmin": false
+      }
+    },
+    "ast_icon_chip": {
+      "id": "ast_icon_chip",
+      "kind": "icon",
+      "intent": "feature-icon",
+      "altTextId": "str_alt_icon_chip",
+      "editorMeta": {
+        "label": "Chip icon",
+        "replaceableViaAdmin": false
+      }
+    },
+    "ast_icon_shield": {
+      "id": "ast_icon_shield",
+      "kind": "icon",
+      "intent": "feature-icon",
+      "altTextId": "str_alt_icon_shield",
+      "editorMeta": {
+        "label": "Shield icon",
+        "replaceableViaAdmin": false
+      }
+    },
+    "ast_icon_cpu": {
+      "id": "ast_icon_cpu",
+      "kind": "icon",
+      "intent": "feature-icon",
+      "altTextId": "str_alt_icon_cpu",
+      "editorMeta": {
+        "label": "CPU icon",
+        "replaceableViaAdmin": false
+      }
+    },
+    "ast_icon_gpu": {
+      "id": "ast_icon_gpu",
+      "kind": "icon",
+      "intent": "feature-icon",
+      "altTextId": "str_alt_icon_gpu",
+      "editorMeta": {
+        "label": "GPU icon",
+        "replaceableViaAdmin": false
+      }
+    },
+    "ast_icon_ram": {
+      "id": "ast_icon_ram",
+      "kind": "icon",
+      "intent": "feature-icon",
+      "altTextId": "str_alt_icon_ram",
+      "editorMeta": {
+        "label": "RAM icon",
+        "replaceableViaAdmin": false
+      }
+    }
+  }
+}
